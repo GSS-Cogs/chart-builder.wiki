@@ -23,7 +23,7 @@ https://ons-idp.atlassian.net/wiki/spaces/UT/pages/179929099/Chart+Builder
 
 For the purpose of this wiki we'll define two key UI features:
 
-* A **chart configurator** which allows a user to specify a data source, data series, chart type and other chart preferences/stylistic aspects.
+* A **chart configurator** which allows a user to specify a data source, data series, chart type and other chart preferences/stylistic aspects
 * A **chart preview** which shows the user a preview of the chart they have created
 
 ## Development Log
@@ -44,7 +44,39 @@ Key ways we can manage the complexity are:
 
 ### Chart configuration constraints - some initial considerations
 
-As a starting point we considered a list of rules and statements that might be relevant to the design of the chart configurator.
+As a starting point we considered a list of rules and statements that might be relevant to the design of the chart configurator. Their purpose is to stimulate the design process by creating an initial set of constraints
+
+* A data source should always be selected before other chart options are presented to the user
+
+* X and Y data dimensions should be selected by the user before the chart type options are presented to the user
+
+* Chart 'main type' should be selected before chart sub-types are presented to the user
+
+* A limited set of predefined colour palettes to indicate data series will be available to the user
+
+* The chart background should always be a standard light blue-grey
+
+* Chart titles should always be at the top
+
+* Some charts don't need a title
+
+* Line chart series should always be 2px wide
+
+* Bar chart bar padding should always be 5% of bar width
+
+* Responsive charts should never be smaller than 400px / 25rem
+
+* A chart's dimensions should never exceed 1920px×1080px
+
+* Axis labels for the start and end of the domain should always be shown
+
+* Gridlines should always have an opacity of less than 0.7
+
+* Gridlines should always be dashed
+
+* For continuous variables axis tick labels should never exceed a tick density of more than 1 tick per 40px 
+
+* The user should be offered a set of predefined chart sizes such as big, medium, small as well as a responsive chart option
 
 
 
