@@ -15,7 +15,7 @@ A specific list of objectives for the POC are:
 * Implement the POC in awareness of the technical constraints and framework of Plone/Volto so that integration effort is minimal
 
  
-## Visual and User Experience Design
+## User Interface and Experience Design
 
 UI/UX design is specified here:
 
