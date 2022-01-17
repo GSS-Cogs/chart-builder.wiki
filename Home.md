@@ -44,7 +44,7 @@ Key ways we can manage the complexity are:
 
 ### Chart configuration constraints - some initial considerations
 
-As a starting point we considered a list of rules and statements that might be relevant to the design of the chart configurator. Their purpose is to stimulate the design process by creating an initial set of constraints to be extended, questioned, changed or removed
+As a starting point we considered a list of rules and statements that might be relevant to the design of the chart configurator. The purpose of this list is to stimulate the design process by creating an initial set of constraints to be extended, questioned, changed or removed
 
 * A data source should always be selected before other chart options are presented to the user
 
@@ -58,15 +58,15 @@ As a starting point we considered a list of rules and statements that might be r
 
 * Chart titles should always be at the top
 
-* Some charts don't need a title
+* Some charts don't need a title if they are self explanatory or explained by surrounding context
 
-* Line chart series should always be 2px wide
+* Line chart series plot lines should always be 2px wide, irrespective of chart dimensions
 
 * Bar chart bar padding should always be 5% of bar width
 
 * Responsive charts should never be smaller than 400px / 25rem
 
-* A chart's dimensions should never exceed 1920px×1080px
+* A chart's dimensions should never exceed 1920px × 1080px
 
 * Axis labels for the start and end of the domain should always be shown
 
@@ -79,6 +79,12 @@ As a starting point we considered a list of rules and statements that might be r
 * The user should be offered a set of predefined chart sizes such as big, medium, small as well as a responsive chart option
 
 * No text on the chart other than the title should be less than 11px or greater than 14px
+
+* There should never be more than 10 data series on a single line chart
+
+* There should never be more than 10 data series on a stacked bar chart
+
+* A chart with over 500 visual elements (e.g. svg elements) should trigger a warning before publication
 
 ## Relevant resources
 
