@@ -15,3 +15,8 @@ A specific list of objectives for the POC are:
 * Implement the POC in awareness of the technical constraints and framework of Plone/Volto so that integration effort is minimal
 
  
+## Visual and User Experience Design
+
+UI/UX design is specified here:
+
+https://ons-idp.atlassian.net/wiki/spaces/UT/pages/179929099/Chart+Builder
