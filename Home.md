@@ -44,7 +44,7 @@ Key ways we can manage the complexity are:
 
 ### Chart configuration constraints - some initial considerations
 
-As a starting point we considered a list of rules and statements that might be relevant to the design of the chart configurator. Their purpose is to stimulate the design process by creating an initial set of constraints
+As a starting point we considered a list of rules and statements that might be relevant to the design of the chart configurator. Their purpose is to stimulate the design process by creating an initial set of constraints to be extended, questioned, changed or removed
 
 * A data source should always be selected before other chart options are presented to the user
 
