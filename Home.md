@@ -58,7 +58,7 @@ As a starting point we considered a list of rules and statements that might be r
 
 * Chart titles should always be at the top
 
-* Some charts don't need a title if they are self explanatory or explained by surrounding context
+* Some charts don't need a title if their meaning is self explanatory or clearly indicated in surrounding context
 
 * Line chart series plot lines should always be 2px wide, irrespective of chart dimensions
 
