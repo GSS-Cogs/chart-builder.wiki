@@ -24,13 +24,16 @@ https://ons-idp.atlassian.net/wiki/spaces/UT/pages/179929099/Chart+Builder
 
 ## Relevant resources
 
-data.gov.uk - a searchable catalogue of UK Government open data
+### data.gov.uk - a searchable catalogue of UK Government open data
+
 https://data.gov.uk/
 
-ONS guidance on creating charts
+### ONS guidance on creating charts
+
 https://style.ons.gov.uk/category/data-visualisation/
 
-ONS guidance on creating interactive charts
+### ONS guidance on creating interactive charts
+
 https://style.ons.gov.uk/category/data-visualisation/interactives-chart-animations-dashboards/
 
 
