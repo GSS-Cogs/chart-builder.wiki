@@ -35,5 +35,11 @@ ONS guidance on creating charts
 #### https://style.ons.gov.uk/category/data-visualisation/interactives-chart-animations-dashboards/
 ONS guidance on creating interactive charts
 
+#### https://rawgraphs.io/
+RAWGrapghs - example of a chart builder tool
 
+#### https://nivo.rocks/
+nivo - example of a high quality chart components library
 
+#### https://digital-agenda-data.eu/
+Examples of EU data visualisations based on open data
