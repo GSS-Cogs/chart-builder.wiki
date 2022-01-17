@@ -78,7 +78,7 @@ As a starting point we considered a list of rules and statements that might be r
 
 * The user should be offered a set of predefined chart sizes such as big, medium, small as well as a responsive chart option
 
-
+* No text on the chart other than the title should be less than 11px or greater than 14px
 
 ## Relevant resources
 
