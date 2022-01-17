@@ -21,7 +21,7 @@ The UI/UX design is specified here:
 
 https://ons-idp.atlassian.net/wiki/spaces/UT/pages/179929099/Chart+Builder
 
-For the purpose of this wiki we'll define two key UI elements:
+For the purpose of this wiki we'll define two key UI features:
 
 1. A chart configurator which allows a user to specify a data source, data series to show, chart type and other chart preferences/stylistic aspects.
 2. A chart preview which shows the user a preview of the chart they have created
