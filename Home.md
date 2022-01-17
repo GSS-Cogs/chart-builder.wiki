@@ -4,7 +4,7 @@ The purpose of this wiki is to provide a narrative of the development work carri
 
 ## Chart Builder - Objectives
  
-Chart builder is a proof-of-concept (POC) tool intended to allow users to publish statistical charts from a variety of data sources. The project is an innovation phase and will go through a series of design iterations layering in additional features and capability.
+Chart builder is a proof-of-concept (POC) tool intended to allow users to publish statistical charts from a variety of data sources. The project is in an innovation phase and will go through a series of design iterations layering in additional features and capability.
 
 Once complete the POC will be integrated into a Content Management System (Plone) via its front-end publishing environment (Volto). This integration will be either as a Volto Add-On or as a direct React component integration.
 
