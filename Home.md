@@ -21,6 +21,23 @@ The UI/UX design is specified here:
 
 https://ons-idp.atlassian.net/wiki/spaces/UT/pages/179929099/Chart+Builder
 
+## Development Log
+
+Our starting point was to understand the objectives for the Chart Builder project, who the intended users are, what are some of the basic constraints and how we could separate the work into distinct phases delivering useful iterations of the product at each phase.
+
+We quickly understood that there are potentially a very large number of factors to consider in designing and implementing the chart builder. 
+
+Key ways we can manage the complexity are:
+
+* Fast iteration and feedback cycles between design and development 
+* Start with a small set of chart types and properties
+* Consider how we can keep the chart configurator aspect of the UI clean by limiting the overall number of visible choices shown at a time
+* Identify natural sequences of user actions (e.g. select data first, select chart type second, select chart subtype next, etc.)
+* Attempt to constrain the set of chart configurations to a useful subset of the total possible configurations. 
+
+
+
+
 
 ## Relevant resources
 
