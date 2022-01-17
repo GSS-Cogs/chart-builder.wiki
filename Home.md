@@ -15,11 +15,16 @@ A specific list of objectives for the POC are:
 * Implement the POC in awareness of the technical constraints and framework of Plone/Volto so that integration effort is minimal
 
  
-## User Interface and Experience Design
+## User Interface and User Experience
 
 The UI/UX design is specified here:
 
 https://ons-idp.atlassian.net/wiki/spaces/UT/pages/179929099/Chart+Builder
+
+For the purpose of this wiki we'll define two key UI elements:
+
+1. A chart configurator which allows a user to specify a data source, data series to show, chart type and other chart preferences/stylistic aspects.
+2. A chart preview which shows the user a preview of the chart they have created
 
 ## Development Log
 
@@ -29,13 +34,17 @@ We quickly understood that there are potentially a very large number of factors 
 
 Key ways we can manage the complexity are:
 
-* Fast iteration and feedback cycles between design and development 
+* Fast iteration and feedback cycles between design and development
 * Start with a small set of chart types and properties
 * Consider how we can keep the chart configurator aspect of the UI clean by limiting the overall number of visible choices shown at a time
 * Identify natural sequences of user actions (e.g. select data first, select chart type second, select chart subtype next, etc.)
-* Attempt to constrain the set of chart configurations to a useful subset of the total possible configurations. 
+* Attempt to constrain the set of chart configurations to a useful subset of the total possible configurations
+* Explore a diverse set of example data to understand how the shape and extents of different datasets vary
+* Identify design principles and statistical best practice we can encapsulate into the published charts and thereby constrain the chart configuration choices
 
+### Chart configuration constraints - some initial considerations
 
+As a starting point we considered a list of rules and statements that might be relevant to the design of the chart configurator.
 
 
 
