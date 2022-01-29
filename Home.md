@@ -30,6 +30,13 @@ For the purpose of this wiki we'll define two key UI features:
 * A **chart configurator** which allows a user to specify a data source, data series, chart type and other chart preferences/stylistic aspects
 * A **chart preview** which shows the user a preview of the chart they have created
 
+## Online demo
+
+An online demo of chart builder is hosted on Google Cloud Platform:
+
+https://chart-builder-no4vxskx7a-nw.a.run.app/
+
+
 ## Development Log
 
 Our starting point was to understand the objectives for the Chart Builder project, who the intended users are, what are some of the basic constraints and how we could separate the work into distinct phases delivering useful iterations of the product at each phase.
