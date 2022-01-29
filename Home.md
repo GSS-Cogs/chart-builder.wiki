@@ -19,7 +19,11 @@ A specific list of objectives for the POC are:
 
 The UI/UX design is specified here:
 
-https://ons-idp.atlassian.net/wiki/spaces/UT/pages/179929099/Chart+Builder
+https://www.figma.com/file/84XELgGlZTrF83oxXrZEX1/Chart_Builder
+
+and here:
+
+https://5b8wy6.axshare.com/#id=nbwhwx&p=chart_builder
 
 For the purpose of this wiki we'll define two key UI features:
 
