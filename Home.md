@@ -37,7 +37,7 @@ An online demo of chart builder is hosted on Google Cloud Platform:
 https://chart-builder-no4vxskx7a-nw.a.run.app/
 
 
-## Development Log
+## Development log
 
 Our starting point was to understand the objectives for the Chart Builder project, who the intended users are, what are some of the basic constraints and how we could separate the work into distinct phases delivering useful iterations of the product at each phase.
 
@@ -96,6 +96,45 @@ As a starting point we considered a list of rules and statements that might be r
 * There should never be more than 10 data series on a stacked bar chart
 
 * A chart with over 500 visual elements (e.g. svg elements) should trigger a warning before publication
+
+
+### Extensible design of the chart properties configurator
+
+TBC
+
+### Publish to image feature
+
+TBC
+
+https://github.com/tsayen/dom-to-image
+
+### Responsive chart vs user specified dimensions chart
+
+TBC
+
+### Support for mobile devices
+
+TBC
+
+### Integration with Plone-Volto
+
+TBC
+
+### CSV file loading 
+
+TBC
+
+### Tidy data support
+
+TBC
+
+### html text for title, statistical summary, source and footnotes
+
+TBC
+
+### Evaluation of plotly.js as the chart rendering technology
+
+TBC
 
 ## Relevant resources
 
