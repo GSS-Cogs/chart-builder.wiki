@@ -98,6 +98,11 @@ As a starting point we considered a list of rules and statements that might be r
 * A chart with over 500 visual elements (e.g. svg elements) should trigger a warning before publication
 
 
+### Chart design and best practice
+
+TBC
+
+
 ### Extensible design of the chart properties configurator
 
 TBC
