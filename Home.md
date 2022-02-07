@@ -100,12 +100,17 @@ As a starting point we considered a list of rules and statements that might be r
 
 ### Chart design and best practice
 
-TBC
+Our primary source of guidance on chart design best practice is the following ONS guides:
 
+https://style.ons.gov.uk/category/data-visualisation/
+
+https://style.ons.gov.uk/category/data-visualisation/interactives-chart-animations-dashboards/
+
+We are also drawing directly on data visualisation expertise within our team and experts within ONS.
 
 ### Extensible design of the chart properties configurator
 
-TBC
+We have implemented an extensible design for the chart properties configurator following the open for extension, closed for modification principle. This uses a declarative JSON schema to define which chart properties the user may configure and then maps the users selections through to chart layout specification that is passed to the charting library.
 
 ### Publish to image feature
 
