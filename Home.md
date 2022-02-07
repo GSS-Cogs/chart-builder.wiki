@@ -114,13 +114,15 @@ We have implemented an extensible design for the chart properties configurator f
 
 ### Publish to image feature
 
-TBC
+As an initial end-to-end proof of concept we have implemented a publish to image feature for the chart builder. This uses the dom-to-image library and renders all content within the chart-preview element into a .png image file and automatically saves the output.
 
 https://github.com/tsayen/dom-to-image
 
 ### Responsive chart vs user specified dimensions chart
 
-TBC
+During the discovery phase we have explored options for implementing both user specified dimension charts and also responsive charts. With responsive charts we found that plotly.js doesn't always render these properly, for example the chart legend will  overlay the x axis tick labels when the chart is sized less than 250px in height.
+
+We are working with the UI/UX team to define a set of size constraints for charts that keeps the rendered chart to a high standard of presentation. Plotly also offers chart properties that allow x and y offsets of chart elements to be specified which may be useful to provide to the user to override issues such as the legend intersecting with the x axis.
 
 ### Support for mobile devices
 
