@@ -94,11 +94,13 @@ Our initial implementation is focussing on proving out the core functionality of
 
 ### CSV file loading 
 
-TBC
+We have implemented support for loading data from a CSV file into the chart builder. This was a natural first step in getting data ingested into the application because of the relative ease of implementation. CSV is also still a popular format for holding data amongst the GSS community and is a supported download format from data.gov.uk
+
+For convenient UX we have implemented a drag-drop zone for csv files that occupies the empty state space of the empty chart preview before it has data loaded.
 
 ### Tidy data support
 
-TBC
+We have implemented support for tidy data which is the IDS standard for storing datasets. As a part of this support we have also implemented a UI feature for the user to specify which columns in the data are the category axis, measure of interest and dimension of interest. The user may then select Y series  from those available within the dimension of interest.
 
 ### html text for title, statistical summary, source and footnotes
 
