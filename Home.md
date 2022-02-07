@@ -64,7 +64,7 @@ https://style.ons.gov.uk/category/data-visualisation/
 
 https://style.ons.gov.uk/category/data-visualisation/interactives-chart-animations-dashboards/
 
-We are also drawing directly on data visualisation expertise within our team and experts within ONS.
+We are also drawing directly on data visualisation expertise within our team and from experts within ONS.
 
 ### Extensible design of the chart properties configurator
 
@@ -84,7 +84,13 @@ We are working with the UI/UX team to define a set of size constraints for chart
 
 ### Support for mobile devices
 
-TBC
+There are several aspects to support for mobile users:
+
+* We have to consider the publisher type user who will view the chart builder and the chart preview
+* We also have to consider the end user (consumer) of the published charts
+* A further dimension to consider is on the accessibility of inputs to touch screen devices (size of the inputs and touch specific event handling).
+
+Our initial implementation is focussing on proving out the core functionality of the chart builder, as we progress then progressively greater support will be added for mobile devices. 
 
 ### Integration with Plone-Volto
 
