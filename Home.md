@@ -25,10 +25,10 @@ and here:
 
 https://5b8wy6.axshare.com/#id=nbwhwx&p=chart_builder
 
-For the purpose of this wiki we'll define two key UI features:
+We have created a space optimised layout for the chart builder reducing as much unnecessary content as possible. Chart builder can be characterised very much as a web application vs a website or webpage. The screen has has two key features:
 
-* A **chart configurator** which allows a user to specify a data source, data series, chart type and other chart preferences/stylistic aspects
-* A **chart preview** which shows the user a preview of the chart they have created
+* A **chart configurator** (left) which allows a user to specify a data source, data series, chart type and other chart preferences/stylistic aspects
+* A **chart preview** (right) which shows the user a preview of the chart they have created
 
 ## Online demo
 
@@ -52,8 +52,6 @@ Key ways we can manage the complexity are:
 * Attempt to constrain the set of chart configurations to a useful subset of the total possible configurations
 * Explore a diverse set of example data to understand how the shape and extents of different datasets vary
 * Identify design principles and statistical best practice we can encapsulate into the published charts and thereby constrain the chart configuration choices
-
-
 
 
 ### Chart design and best practice
