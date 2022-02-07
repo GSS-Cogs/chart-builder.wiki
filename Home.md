@@ -53,49 +53,7 @@ Key ways we can manage the complexity are:
 * Explore a diverse set of example data to understand how the shape and extents of different datasets vary
 * Identify design principles and statistical best practice we can encapsulate into the published charts and thereby constrain the chart configuration choices
 
-### Chart configuration constraints - some initial considerations
 
-As a starting point we considered a list of rules and statements that might be relevant to the design of the chart configurator. The purpose of this list is to stimulate the design process by creating an initial set of constraints to be extended, questioned, changed or removed
-
-* A data source should always be selected before other chart options are presented to the user
-
-* X and Y data dimensions should be selected by the user before the chart type options are presented to the user
-
-* Chart 'main type' should be selected before chart sub-types are presented to the user
-
-* A limited set of predefined colour palettes to indicate data series will be available to the user
-
-* The chart background should always be a standard light blue-grey
-
-* Chart titles should always be at the top
-
-* Some charts don't need a title if their meaning is self explanatory or clearly indicated in surrounding context
-
-* Line chart series plot lines should always be 2px wide, irrespective of chart dimensions
-
-* Bar chart bar padding should always be 5% of bar width
-
-* Responsive charts should never be smaller than 400px / 25rem
-
-* A chart's dimensions should never exceed 1920px × 1080px
-
-* Axis labels for the start and end of the domain should always be shown
-
-* Gridlines should always have an opacity of less than 0.7
-
-* Gridlines should always be dashed
-
-* For continuous variables axis tick labels should never exceed a tick density of more than 1 tick per 40px 
-
-* The user should be offered a set of predefined chart sizes such as big, medium, small as well as a responsive chart option
-
-* No text on the chart other than the title should be less than 11px or greater than 14px
-
-* There should never be more than 10 data series on a single line chart
-
-* There should never be more than 10 data series on a stacked bar chart
-
-* A chart with over 500 visual elements (e.g. svg elements) should trigger a warning before publication
 
 
 ### Chart design and best practice
@@ -151,6 +109,51 @@ TBC
 ### SPARQL data sources
 
 TBC
+
+### Chart configuration constraints - some initial considerations
+
+As a starting point we considered a list of rules and statements that might be relevant to the design of the chart configurator. The purpose of this list is to stimulate the design process by creating an initial set of constraints to be extended, questioned, changed or removed
+
+* A data source should always be selected before other chart options are presented to the user
+
+* X and Y data dimensions should be selected by the user before the chart type options are presented to the user
+
+* Chart 'main type' should be selected before chart sub-types are presented to the user
+
+* A limited set of predefined colour palettes to indicate data series will be available to the user
+
+* The chart background should always be a standard light blue-grey
+
+* Chart titles should always be at the top
+
+* Some charts don't need a title if their meaning is self explanatory or clearly indicated in surrounding context
+
+* Line chart series plot lines should always be 2px wide, irrespective of chart dimensions
+
+* Bar chart bar padding should always be 5% of bar width
+
+* Responsive charts should never be smaller than 400px / 25rem
+
+* A chart's dimensions should never exceed 1920px × 1080px
+
+* Axis labels for the start and end of the domain should always be shown
+
+* Gridlines should always have an opacity of less than 0.7
+
+* Gridlines should always be dashed
+
+* For continuous variables axis tick labels should never exceed a tick density of more than 1 tick per 40px 
+
+* The user should be offered a set of predefined chart sizes such as big, medium, small as well as a responsive chart option
+
+* No text on the chart other than the title should be less than 11px or greater than 14px
+
+* There should never be more than 10 data series on a single line chart
+
+* There should never be more than 10 data series on a stacked bar chart
+
+* A chart with over 500 visual elements (e.g. svg elements) should trigger a warning before publication
+
 
 ## Relevant resources
 
