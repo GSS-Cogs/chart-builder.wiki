@@ -25,7 +25,9 @@ and here:
 
 https://5b8wy6.axshare.com/#id=nbwhwx&p=chart_builder
 
-We have created a space optimised layout for the chart builder reducing as much unnecessary content as possible. Chart builder can be characterised very much as a web application vs a website or webpage. The screen has has two key features:
+We have created a space optimised layout for the chart builder reducing as much unnecessary content as possible. Chart builder can be characterised very much as a web application vs a website or webpage. 
+
+The main window has has two key features:
 
 * A **chart configurator** (left) which allows a user to specify a data source, data series, chart type and other chart preferences/stylistic aspects
 * A **chart preview** (right) which shows the user a preview of the chart they have created
@@ -90,10 +92,6 @@ There are several aspects to support for mobile users:
 
 Our initial implementation is focussing on proving out the core functionality of the chart builder, as we progress then progressively greater support will be added for mobile devices. 
 
-### Integration with Plone-Volto
-
-TBC
-
 ### CSV file loading 
 
 TBC
@@ -108,7 +106,11 @@ TBC
 
 ### Evaluation of plotly.js as the chart rendering technology
 
-TBC
+In awareness of the limited time resource for the initial development phase of chart builder we have opted to use plotly.js as the charting technology to render the charts. Plotly was also included in a previous code-base within the organisation (the climate change v1 dashboard) and so formed a useful reference resource.
+
+### Integration with Plone-Volto
+
+We are starting work on integrating chart builder with the plone-volto data driven CMS that is part of a wider project to build a publication platform for use within GSS.
 
 ### SPARQL data sources
 
