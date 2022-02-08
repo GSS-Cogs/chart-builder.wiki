@@ -102,9 +102,11 @@ For convenient UX we have implemented a drag-drop zone for csv files that occupi
 
 We have implemented support for tidy data which is the IDS standard for storing datasets. As a part of this support we have also implemented a UI feature for the user to specify which columns in the data are the category axis, measure of interest and dimension of interest. The user may then select Y series  from those available within the dimension of interest.
 
-### html text for title, statistical summary, source and footnotes
+### Title, statistical summary, source and footnotes
 
-TBC
+Chart title, summary, source and footnotes have special treatment within chart builder in that they are not included in the properties configurator. These textual aspects of the chart will likely be input by text 'blocks' within the CMS. The exact relationship between these elements and the main chart have yet to be explored as we push forward with the CMS integration.
+
+In the initial standalone chart builder we have included these elements as disconnected components (functionally separate from the chart builder) that show as blocks of editable text much as they will do in the CMS.
 
 ### Evaluation of plotly.js as the chart rendering technology
 
