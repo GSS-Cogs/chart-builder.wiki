@@ -136,8 +136,8 @@ The integration encompasses several dimensions:
 
 We looked to two reference implementations to guide us:
 
-1. [volto-plotlycharts](https://github.com/eea/volto-plotlycharts/) Add-On  - a chart building tool but with too many features for our requirements 
-2. [Climate change dashboard v1](https://climate-change.data.gov.uk/) - a reference site we aimed to replicate in the DD-CMS to prove out it's ability to present charts and related content to publication standard  
+1. [volto-plotlycharts Add-On](https://github.com/eea/volto-plotlycharts/) - a similar chart building tool but many more features than our requirements
+2. [Climate change dashboard v1](https://climate-change.data.gov.uk/) - a reference site we aim to replicate in the DD-CMS to prove out it's ability to present charts and related content to publication standard  
 
 
 **Volto Add-Ons**
