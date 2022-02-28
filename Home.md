@@ -112,9 +112,39 @@ In the initial standalone chart builder we have included these elements as disco
 
 In awareness of the limited time resource for the initial development phase of chart builder we have opted to use plotly.js as the charting technology to render the charts. Plotly was also included in a previous code-base within the organisation (the climate change v1 dashboard) and so formed a useful reference resource.
 
-### Integration with Plone-Volto
+### Integration with Plone-Volto Data Driven CMS
 
-We are starting work on integrating chart builder with the plone-volto data driven CMS that is part of a wider project to build a publication platform for use within GSS.
+**Objective**
+
+Our objective is to integrate the Chart Builder into the Plone-Volto Data Driven Content Management System (DD-CMS) to allow users to easily publish charts along with other content types into pages, articles, and other document types.
+
+The integration encompasses several dimensions:
+
+- Understanding the technical requirements and constraints of integrating with Volto
+- Defining the responsibilities and separation of concerns of data sources and publication outputs
+- Adapting the Chart Builder source code to work with Volto
+
+
+**Plone-Volto overview**
+
+[Plone](https://plone.org/) is a content management system written in Python. 
+
+[Volto](https://plone.org/what-is-plone/volto) is an extensible React front-end for Plone.
+
+ 
+**Reference implementations**
+
+We looked to two reference implementations to guide us:
+
+1. [volto-plotlycharts](https://github.com/eea/volto-plotlycharts/) Add-On  - a chart building tool but with too many features for our requirements 
+2. [Climate change dashboard v1](https://climate-change.data.gov.uk/) - a reference site we aimed to replicate in the DD-CMS to prove out it's ability to present charts and related content to publication standard  
+
+
+**Volto Add-Ons**
+
+A common approach to extending Volto is to create Volto Add-Ons
+
+
 
 ### SPARQL data sources
 
