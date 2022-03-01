@@ -142,8 +142,57 @@ We looked to two reference implementations to guide us:
 
 **Volto Add-Ons**
 
-A common approach to extending Volto is to create Volto Add-Ons
+A common approach to extending Volto is to create Volto add-ons.  
 
+The following tutorials are useful:
+
+- https://training.plone.org/5/voltoaddons/01-addon-basics.html
+
+- https://www.youtube.com/watch?v=2itgnnNU3tM
+
+
+
+**Key concepts and considerations of volto add-on development** 
+
+- Volto provides Server Side Rendering (SSR) - as such any code or dependencies that are only able to run in the browser should be code split to prevent them running on the server
+
+- SSR is managed by Razzle. - creates 2 configs, 2 ports, 2 webpack instances, both watching and hot reloading the same filesystem, in parallel during development 
+
+- The Volto project plus add-ons act collectively as a monorepo
+
+- yarn is used to manage dependencies for the main volto project and its add-ons
+
+- Common dependencies with matching versions will be hoisted up to the main volto project
+
+- Volto add-ons are configured as yarn workspaces so that volto knows to install their dependencies
+
+  
+
+**How we created the volto-chart-builder add-on**
+
+Notable points on the implementation are:
+
+- We created the `volto-chart-builder` add-on using the procedure outlined in the Volto add-ons [tutorial](https://training.plone.org/5/voltoaddons/01-addon-basics.html)
+- The location of the dd-cms repo is https://github.com/GSS-Cogs/dd-cms
+- The add-on was created using a code generator tool called Yeoman (yo)
+- The add-on is named `volto-chart-builder` and is located in `volto/src/addons`
+- The add-on wraps the `chart-builder` allowing chart builder to continue to be developed as a standalone project in its own repository
+- We use [mrs-developer](https://www.npmjs.com/package/mrs-developer) to sync the `chart-builder` source code code into `volto/src/addons` on build
+- The `volto-chart-builder` add-on is registered in the `addons` section of volto's `package.json` 
+- The `volto-chart-builder` add-on is also registered in the `workspaces` section of volto's `package.json` 
+- A separate branch of chart-builder, `volto-integration`, is being maintained for the volto add-on. This is required because some of the styling in the standalone chart builder clashes with styling in volto  
+
+
+
+**Tips on working with the solution:**
+
+- Docker can be used to conveniently run and debug both Plone and Volto (both must be running for the solution to load) 
+- Hot Module Reloading (HMR) is available on both client and server
+- The compile cycle after code changes can be quite lengthy
+- It is possible to restart the Volto container without restarting Plone using the restart button in Docker Desktop
+- Use the React dev tools to inspect the state of volto components
+- Use `yarn develop` to sync the `chart-builder` source code into the volto monorepo
+- A development environment for Windows devs can be set up using WSL2 connected with visual studio code and Docker Desktop
 
 
 ### SPARQL data sources
