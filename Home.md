@@ -194,6 +194,40 @@ Notable points on the implementation are:
 - Use `yarn develop` to sync the `chart-builder` source code into the volto monorepo
 - A development environment for Windows devs can be set up using WSL2 connected with visual studio code and Docker Desktop
 
+**View and Edit components**
+
+Volto has the concept of View and Edit components. 
+
+- View components show a block's content when the CMS is not in edit mode. 
+- Edit components are shown when the block is being edited.
+
+The View and Edit components for the chart builder add-on are located in `volto-chart-builder/src/components`
+
+- `ChartbuilderView` is the View component of the add-on and provides a preview of the plotly chart.
+- `ChartBuilderEdit` is the Edit component of the add-on and includes a preview of the plotly chart that shows in the block and a chart properties configurator that shows in the Volto `SidebarPortal`. This component also saves changes to the block state (e.g. configuration of the chart) to the backend.
+
+Both of these components import and wrap components from the standalone `chart-builder` source code in `volto/src/addons/chart-builder`
+
+**Issues encountered and their solutions** 
+
+**1. Server Side Rendering of client libraries**
+
+Webpack threw the error `ReferenceError: window is not defined` when running Volto with our chart builder add-on. The error was caused by the SSR attempting render react-plotly.js in the node-express environment which does not have access to the window object. 
+
+The solution to the issue was to conditionally load the react-plotly dependency only when the code is run client side, using the following statement:
+
+`const Plot = typeof window !== "undefined" ? require("react-plotly.js").default : null;`    
+
+
+**2. Dependency management issues**
+
+We removed conflicting versions of dependencies that existed in both the Volto and chart-builder projects. We retained the dependencies in Volto and removed them from chart-builder. A longer term solution is to package chart builder up as a dependency of the volto-chart-builder add-on.
+
+
+**3. Block state update performance issues**
+
+Our initial implementation of block state updates to the plone back-end showed some lag when updating text fields. We resolved this issue by debouncing updates to the chart config state.   
+
 
 ### SPARQL data sources
 
