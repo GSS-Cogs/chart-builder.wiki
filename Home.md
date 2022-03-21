@@ -231,7 +231,70 @@ Our initial implementation of block state updates to the plone back-end showed s
 
 ### SPARQL data sources
 
-TBC
+<u>Example SPARQL queries</u>
+
+**Carbon dioxide (CO2) emissions (territorial basis) per capita by local authority, UK, 2019, (tonnes of carbon dioxide)**
+
+```
+PREFIX qb: <http://purl.org/linked-data/cube#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX geo: <http://statistics.data.gov.uk/def/statistical-geography#>
+PREFIX data: <http://gss-data.org.uk/data/gss_data/climate-change/beis-2005-to-2019-local-authority-carbon-dioxide-co2-emissions#>
+PREFIX dim: <http://gss-data.org.uk/data/gss_data/climate-change/beis-2005-to-2019-local-authority-carbon-dioxide-co2-emissions#dimension/>
+PREFIX meas: <http://gss-data.org.uk/def/climate-change/measure/>
+
+SELECT ?geography_uri ?label  (ROUND((SUM(xsd:float(?val)) * 100) / 100) AS ?values)
+WHERE {
+  ?obs qb:dataSet data:dataset ;
+       dim:year <http://reference.data.gov.uk/id/year/2019> ;
+       dim:local-authority-code ?geography_uri ;
+       meas:territorial-emissions ?val .
+
+       FILTER(?geography_uri != <http://statistics.data.gov.uk/id/statistical-geography/N92000002>)
+
+    OPTIONAL { ?geography_uri geo:officialname ?label }
+}
+GROUP BY ?geography_uri ?label
+```
+
+
+
+**Woodland area by UK Local Authority, 2019**
+
+```
+PREFIX qb: <http://purl.org/linked-data/cube#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX geo: <http://statistics.data.gov.uk/def/statistical-geography#>
+PREFIX data: <http://gss-data.org.uk/data/gss_data/climate-change/forestry-research-woodland-area-local-authority#>
+PREFIX dim: <http://gss-data.org.uk/data/gss_data/climate-change/forestry-research-woodland-area-local-authority#dimension/>
+PREFIX meas: <http://gss-data.org.uk/def/climate-change/measure/>
+
+SELECT ?geography_uri ?label (SUM(xsd:float(?val)) as ?values)
+WHERE {
+  ?obs qb:dataSet data:dataset ;
+       dim:year <http://reference.data.gov.uk/id/year/2019> ;
+       dim:local-authority-area ?wrong_la_uri ;
+       meas:woodland ?val ;
+       <http://purl.org/linked-data/sdmx/2009/attribute#unitMeasure> <http://gss-data.org.uk/def/climate-change/concept/measurement-unit/percentage> ;
+       .
+
+   BIND (
+     IRI(
+       REPLACE(
+         STR(?wrong_la_uri),
+         "^.*/",
+         "http://statistics.data.gov.uk/id/statistical-geography/"
+       )
+     ) AS ?geography_uri )
+   FILTER(?geography_uri != <http://statistics.data.gov.uk/id/statistical-geography/N92000002>)
+
+OPTIONAL { ?geography_uri geo:officialname ?label }
+
+}
+GROUP BY ?geography_uri ?label
+```
+
+
 
 ### Chart configuration constraints - some initial considerations
 
