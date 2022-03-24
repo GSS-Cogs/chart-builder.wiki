@@ -10,10 +10,7 @@ Once complete the POC will be integrated into a Content Management System (Plone
 
 A specific list of objectives for the POC are:
 
-* Enable users to quickly and easily publish high quality charts from a selectable data source
-* The system should be flexible to accept a diverse range of data 
-* Implement the POC in awareness of the technical constraints and framework of Plone/Volto so that integration effort is minimal
-
+![image](https://user-images.githubusercontent.com/97177618/159930084-c571328d-7c4a-47a0-895e-5a89eeba85bd.png)
  
 ## User Interface and User Experience
 
