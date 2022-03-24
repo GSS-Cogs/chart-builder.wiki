@@ -228,7 +228,7 @@ Our initial implementation of block state updates to the plone back-end showed s
 
 ### SPARQL data sources
 
-Using https://beta.gss-data.org.uk/tools/sparql as the endpoint for these queries
+Using https://beta.gss-data.org.uk/sparql as the endpoint for these queries
 
 <u>Example SPARQL queries</u>
 
