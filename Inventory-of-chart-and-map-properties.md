@@ -27,10 +27,10 @@ The common layout properties that apply to both charts and maps are defined in `
 | Name              | Function                                            | Set by | Input type   | Default value | Comments                             |
 | ----------------- | --------------------------------------------------- | ------ | ------------ | ------------- | ------------------------------------ |
 | **height**        | Sets the svg height in pixels                       | User   | Text         | "550"         |                                      |
-| **marginLeft**    | Sets the left margin in pixels                      | User   | Text         | "0"           |                                      |
+| **marginLeft**    | Sets the left margin in pixels                      | User   | Text         | "70"           |                                      |
 | **marginRight**   | Sets the right margin in pixels                     | User   | Text         | "0"           |                                      |
 | **marginTop**     | Sets the right margin in pixels                     | User   | Text         | "0"           |                                      |
-| **marginBottom**  | Sets the bottom margin in pixels                    | User   | Text         | "0"           |                                      |
+| **marginBottom**  | Sets the bottom margin in pixels                    | User   | Text         | "70"           |                                      |
 | **interactivity** | Enables or disables hover info text for data series | User   | Radio option | "x+y"         | Possible values are "x+y" and "none" |
 
 
