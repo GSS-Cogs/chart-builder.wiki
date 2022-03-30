@@ -42,7 +42,7 @@ The chart layout properties are defined in `src/context/initialChartState` and a
 | Name                    | Function                                            | Set by | Input type   | Default value | Comments                                                     |
 | ----------------------- | --------------------------------------------------- | ------ | ------------ | ------------- | ------------------------------------------------------------ |
 | **showLegend**          | Shows or hides the legend                           | User   | Checkbox     | true          |                                                              |
-| **xAxisOffset**         | Sets the distance between the legend and the x axis | User   | Text         | -0.25         | Negative value moves the legend down. A value of -1 moves the legend down by the same height as the chart. Useful values are between 0 and - 0.3. |
+| **xAxisOffset**         | Sets the distance between the legend and the x axis | User   | Text         | -0.18         | Negative value moves the legend down. A value of -1 moves the legend down by the same height as the chart. Useful values are between 0 and - 0.3. |
 | **showGridLines**       | Shows or hides gridlines on the chart.              | User   | Checkbox     | true          |                                                              |
 | **xAxisTitle**          | Sets the title of the X axis                        | User   | Text         | ""            |                                                              |
 | **xTickLabelMaxLength** | Sets the maximum length of X axis tick labels       | User   | Text         | 40            | Prevents long X axis tick labels (e.g. categorical labels) taking away space from the plot area. |
