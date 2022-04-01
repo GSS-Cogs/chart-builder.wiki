@@ -22,7 +22,7 @@ In the current implementation these various inputs come together to form a chart
 
 **Common layout properties**
 
-The common layout properties that apply to both charts and maps are defined in `src/context/initialChartState` and are mapped to the Plotly `layout` in `src/plotly/layout.ts` in the function `getCommonLayout` 
+The common layout properties that apply to both charts and maps are defined in `src/context/ChartPropertiesSchema` and are mapped to the Plotly `layout` in `src/plotly/layout.ts` in the function `getCommonLayout` 
 
 | Name              | Function                                            | Set by | Input type   | Default value | Comments                             |
 | ----------------- | --------------------------------------------------- | ------ | ------------ | ------------- | ------------------------------------ |
@@ -37,7 +37,7 @@ The common layout properties that apply to both charts and maps are defined in `
 
 **Chart layout properties**
 
-The chart layout properties are defined in `src/context/initialChartState` and are mapped to the Plotly `layout` in `src/plotly/layout.ts` in the function `getChartLayout` 
+The chart layout properties are defined in `src/context/ChartPropertiesSchema` and are mapped to the Plotly `layout` in `src/plotly/layout.ts` in the function `getChartLayout` 
 
 | Name                    | Function                                            | Set by | Input type   | Default value | Comments                                                     |
 | ----------------------- | --------------------------------------------------- | ------ | ------------ | ------------- | ------------------------------------------------------------ |
@@ -54,7 +54,7 @@ The chart layout properties are defined in `src/context/initialChartState` and a
 
 **Map layout properties**
 
-The map layout properties are defined in `src/context/initialChartState` and are mapped to the Plotly `layout` in `src/plotly/layout.ts` in the function `getMapLayout` 
+The map layout properties are defined in `src/context/ChartPropertiesSchema` and are mapped to the Plotly `layout` in `src/plotly/layout.ts` in the function `getMapLayout` 
 
 | Name               | Function                                                     | Set by | Type         | Default value | Comments                                                     |
 | ------------------ | ------------------------------------------------------------ | ------ | ------------ | ------------- | ------------------------------------------------------------ |
@@ -68,7 +68,7 @@ The map layout properties are defined in `src/context/initialChartState` and are
 
 **Chart data properties**
 
-Chart data properties are specified in two places  `src/context/defaultChartProperties.ts` and in `src/plotly/chartDefinition.ts` in the function `getChartData`.
+Chart data properties are specified in two places  `src/context/ChartPropertiesSchema.ts` and in `src/plotly/chartDefinition.ts` in the function `getChartData`.
 
 | Name            | Function                                                     | Set by   | Type         | Default value | Comments                                                     |
 | --------------- | ------------------------------------------------------------ | -------- | ------------ | ------------- | ------------------------------------------------------------ |
@@ -85,7 +85,7 @@ Chart data properties are specified in two places  `src/context/defaultChartProp
 
 **Map data properties**
 
-Map data properties are specified in two places 1) `src/context/defaultChartProperties.ts` and 2)  in the function `getMapData` of `src/plotly/chartDefinition.ts` .
+Map data properties are specified in two places 1) `src/context/ChartPropertiesSchema.ts` and 2)  in the function `getMapData` of `src/plotly/chartDefinition.ts` .
 
 | Name                   | Function                                                     | Set by            | Type         | Default value                         | Comments                                                     |
 | ---------------------- | ------------------------------------------------------------ | ----------------- | ------------ | ------------------------------------- | ------------------------------------------------------------ |
