@@ -14,13 +14,13 @@ We use the webpack included with `react-scripts` to create the package.
 
 There is a separate entry point for the packaged version in [src/library.js](https://github.com/GSS-Cogs/chart-builder/blob/main/src/library.js), that only exposes the React components and extras needed to embed chart builder.
 
-The (webpack.library.config.js)[https://github.com/GSS-Cogs/chart-builder/blob/main/webpack.library.config.js] contains the webpack config used to produce the package.
+The [webpack.library.config.js](https://github.com/GSS-Cogs/chart-builder/blob/main/webpack.library.config.js) contains the webpack config used to produce the package.
 
 ## Rapid Iteration with packaged chart-builder
 
 The early versions of the `volto-chart-builder` extension used `mrs-developer` to directly include `chart-builder`.  
 
-When doing this, `chart-builder` gets included as a (yarn workspace)[https://classic.yarnpkg.com/en/docs/cli/workspace], which  means dependencies for `chart-builder` are included in `volto-chart-builder` (and in `dd-cms`, because we developed the extension inside that project). There is a webpack major version number conflict between `react-scripts` in `chart-builder` (v5) and `dd-cms` (v4). To resolve this initially, we used a branch in `chart-builder` that had the react-scripts dependency removed.
+When doing this, `chart-builder` gets included as a [yarn workspace](https://classic.yarnpkg.com/en/docs/cli/workspace), which  means dependencies for `chart-builder` are included in `volto-chart-builder` (and in `dd-cms`, because we developed the extension inside that project). There is a webpack major version number conflict between `react-scripts` in `chart-builder` (v5) and `dd-cms` (v4). To resolve this initially, we used a branch in `chart-builder` that had the react-scripts dependency removed.
 
 This allowed rapid iteration in the stand alone chart builder, which could then be easily pulled into the `volto-chart-builder` extension, using a `git` branch via `mrs-developer`.  
 
