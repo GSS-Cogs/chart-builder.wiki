@@ -33,7 +33,7 @@ The steps to make this all work are, starting from scratch
 git clone git@github.com:GSS-Cogs/chart-builder.git
 cd chart-builder
 # start the packaged dev watch
-yarn library:dev
+yarn library-dev
 # in a separate shell, setup the yarn link
 cd chart-builder/dist
 # this should register the "gss-cogs-chart-builder" link
