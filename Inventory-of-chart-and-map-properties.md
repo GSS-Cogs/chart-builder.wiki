@@ -26,11 +26,11 @@ The common layout properties that apply to both charts and maps are defined in `
 
 | Name              | Function                                            | Set by | Input type   | Default value | Comments                             |
 | ----------------- | --------------------------------------------------- | ------ | ------------ | ------------- | ------------------------------------ |
-| **height**        | Sets the svg height in pixels                       | User   | Text         | "550"         |                                      |
-| **marginLeft**    | Sets the left margin in pixels                      | User   | Text         | "70"           |                                      |
-| **marginRight**   | Sets the right margin in pixels                     | User   | Text         | "0"           |                                      |
-| **marginTop**     | Sets the right margin in pixels                     | User   | Text         | "0"           |                                      |
-| **marginBottom**  | Sets the bottom margin in pixels                    | User   | Text         | "70"           |                                      |
+| **height**        | Sets the svg height in pixels                       | User   | Text         | "630"         |                                      |
+| **marginLeft**    | Sets the left margin in pixels                      | User   | Text         | "100"           |                                      |
+| **marginRight**   | Sets the right margin in pixels                     | User   | Text         | "50"           |                                      |
+| **marginTop**     | Sets the right margin in pixels                     | User   | Text         | "50"           |                                      |
+| **marginBottom**  | Sets the bottom margin in pixels                    | User   | Text         | "110"           |                                      |
 | **interactivity** | Enables or disables hover info text for data series | User   | Radio option | "x+y"         | Possible values are "x+y" and "none" |
 
 
@@ -42,7 +42,7 @@ The chart layout properties are defined in `src/context/ChartPropertiesSchema` a
 | Name                    | Function                                            | Set by | Input type   | Default value | Comments                                                     |
 | ----------------------- | --------------------------------------------------- | ------ | ------------ | ------------- | ------------------------------------------------------------ |
 | **showLegend**          | Shows or hides the legend                           | User   | Checkbox     | true          |                                                              |
-| **xAxisOffset**         | Sets the distance between the legend and the x axis | User   | Text         | -0.18         | Negative value moves the legend down. A value of -1 moves the legend down by the same height as the chart. Useful values are between 0 and - 0.3. |
+| **xAxisOffset**         | Sets the distance between the legend and the x axis | User   | Text         | -0.2         | Negative value moves the legend down. A value of -1 moves the legend down by the same height as the chart. Useful values are between 0 and - 0.3. |
 | **showGridLines**       | Shows or hides gridlines on the chart.              | User   | Checkbox     | true          |                                                              |
 | **xAxisTitle**          | Sets the title of the X axis                        | User   | Text         | ""            |                                                              |
 | **xTickLabelMaxLength** | Sets the maximum length of X axis tick labels       | User   | Text         | 40            | Prevents long X axis tick labels (e.g. categorical labels) taking away space from the plot area. |
