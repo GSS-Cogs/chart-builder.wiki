@@ -36,8 +36,8 @@ cd chart-builder
 yarn install
 # start the packaged dev watch
 yarn library-dev
-# in a separate shell, setup the yarn link
-cd chart-builder/dist
+# in a separate shell, from the chart-builder dir, setup the yarn link
+cd dist
 # this should register the "gss-cogs-chart-builder" link
 yarn link
 ```
