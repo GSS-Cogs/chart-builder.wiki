@@ -32,6 +32,8 @@ The steps to make this all work are, starting from scratch
 # clone chart-builder
 git clone git@github.com:GSS-Cogs/chart-builder.git
 cd chart-builder
+# install the deps
+yarn install
 # start the packaged dev watch
 yarn library-dev
 # in a separate shell, setup the yarn link
