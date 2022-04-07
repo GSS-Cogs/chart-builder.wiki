@@ -24,7 +24,7 @@ When doing this, `chart-builder` gets included as a [yarn workspace](https://cla
 
 This allowed rapid iteration in the stand alone chart builder, which could then be easily pulled into the `volto-chart-builder` extension, using a `git` branch via `mrs-developer`.  
 
-Long term, `volto-chart-builder` should be using the packaged `chart-builder`. This will introduce some development friction; in principle creating lots of dev point releases in npm for `chart-builder`. This is no good, so the solution is to use (yarn  link)[https://classic.yarnpkg.com/lang/en/docs/cli/link/] and a watching `webpack` config that repeatedly builds the packaged version, without publishing it to npm.
+Long term, `volto-chart-builder` should be using the packaged `chart-builder`. This will introduce some development friction; in principle creating lots of dev point releases in npm for `chart-builder`. This is no good, so the solution is to use [yarn  link](https://classic.yarnpkg.com/lang/en/docs/cli/link/) and a watching `webpack` config that repeatedly builds the packaged version, without publishing it to npm.
 
 The steps to make this all work are, starting from scratch
 
