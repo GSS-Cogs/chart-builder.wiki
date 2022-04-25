@@ -1,7 +1,3 @@
-# **Data flows in DD-CMS**
-
-
-
 ## **Objectives**
 
 1. Define the flows of RDF data in the CMS
