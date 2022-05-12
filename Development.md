@@ -18,58 +18,23 @@ The [webpack.library.config.js](https://github.com/GSS-Cogs/chart-builder/blob/m
 
 ## Rapid Iteration with packaged chart-builder
 
-The early versions of the `volto-chart-builder` extension used `mrs-developer` to directly include `chart-builder`.  
+`volto-chart-builder` extension uses `mrs-developer` to directly include `chart-builder`.  
 
-When doing this, `chart-builder` gets included as a [yarn workspace](https://classic.yarnpkg.com/en/docs/cli/workspace), which  means dependencies for `chart-builder` are included in `volto-chart-builder` (and in `dd-cms`, because we developed the extension inside that project). There is a webpack major version number conflict between `react-scripts` in `chart-builder` (v5) and `dd-cms` (v4). To resolve this initially, we used a branch in `chart-builder` that had the react-scripts dependency removed.
+When doing this, `chart-builder` gets included as a [yarn workspace](https://classic.yarnpkg.com/en/docs/cli/workspace), which  means dependencies for `chart-builder` are included in `volto-chart-builder` (and in `dd-cms`, because we developed the extension inside that project). There is a webpack major version number conflict between `react-scripts` in `chart-builder` (v5) and `dd-cms` (v4). 
 
-This allowed rapid iteration in the stand alone chart builder, which could then be easily pulled into the `volto-chart-builder` extension, using a `git` branch via `mrs-developer`.  
+To resolve this, we maintain a separate `library` branch that has the `react-scripts` dep removed,
+but which keeps having `main` merged into it.
 
-Long term, `volto-chart-builder` should be using the packaged `chart-builder`. This will introduce some development friction; in principle creating lots of dev point releases in npm for `chart-builder`. This is no good, so the solution is to use [yarn  link](https://classic.yarnpkg.com/lang/en/docs/cli/link/) and a watching `webpack` config that repeatedly builds the packaged version, without publishing it to npm.
+We still use `mrs-developer` in `dd-cms` but have some custom webpack config so it "looks" like we
+are using an npm packaged version.
 
-The steps to make this all work are, starting from scratch
+# Releasing a new version to npm
 
-```shell
-# clone chart-builder
-git clone git@github.com:GSS-Cogs/chart-builder.git
-cd chart-builder
-# install the deps
-yarn install
-# start the packaged dev watch
-yarn library-dev
-# in a separate shell, from the chart-builder dir, setup the yarn link
-cd dist
-# this should register the "gss-cogs-chart-builder" link
-yarn link
-```
-
-In your project that plans to use chart-builder:
-
-```shell
-cd project-using-chart-builder
-yarn link gss-cogs-chart-builder
-# > yarn link v1.19.1
-# > success Using linked package for "gss-cogs-chart-builder".
-
-# don't forget to include it as a first party dependency too;
-# devs will eventually want to just pull the packaged version
-yarn add gss-cogs-chart-builder
-```
-
-The `chart-builder/dist` files will be replaced whenever you edit the chart-builder sources. Your `project-using-chart-builder` now effectively uses your local dev copy of `chart-builder`
-
-Eventually you'll build and release a formal version of chart-builder:
+Build and release a formal version of chart-builder:
 
 ```
 cd chart-builder
 VERSION=x.y.z yarn library
 cd dist ; npm publish
 ```
-
-And you will pin the project using chart builder:
-
-```
-cd project-using-chart-builder
-yarn add gss-cogs-chart-builder@x.y.z
-```
-
 
