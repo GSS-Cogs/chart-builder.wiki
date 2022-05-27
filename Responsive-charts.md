@@ -42,6 +42,10 @@ Option 1 is a simpler process for the author and would work well for simpler cha
 
 Option 2 would be best for more complex charts for which a simplified alternative would be clearer for mobile users
 
+The example chart below was created using chrome dev tools to show it in a mobile viewport. The result displays well on mobile.
+
+![image](https://user-images.githubusercontent.com/97177618/170655967-48582cea-1974-4518-9c16-ffaa03a45e09.png)
+
 **Other optimisations**
 
 The figure block padding/margins could be made responsive to increase the available space at small viewports. 
