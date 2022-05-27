@@ -46,3 +46,4 @@ Option 2 would be best for more complex charts for which a simplified alternativ
 
 The figure block padding/margins could be made responsive to increase the available space at small viewports. 
 
+![image](https://user-images.githubusercontent.com/97177618/170655114-925f5431-f09e-4033-8c4e-af1ce07f2495.png)
