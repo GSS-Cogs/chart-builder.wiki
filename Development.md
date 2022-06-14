@@ -28,6 +28,36 @@ but which keeps having `main` merged into it.
 We still use `mrs-developer` in `dd-cms` but have some custom webpack config so it "looks" like we
 are using an npm packaged version.
 
+
+# Testing in Volto
+
+To test / review a branch within dd-cms
+
+- Replace the `tag` key in `mrs.developer.json` with a `branch` key and set the value with the branch name to test. e.g:
+
+  ```
+   "chart-builder": {
+        "url": "https://github.com/GSS-Cogs/chart-builder/",
+        "branch": "issue-55/series-formatting"
+   }
+  ```
+
+- Run the command `yarn develop` in `/dd-cms/volto`. This will invoke mrs developer to sync the specified branch of chart builder into the `volto/add-ons/chart-builder` directory
+
+- Delete the following dependencies from `volto/add-ons/chart-builder/package.json`
+
+```
+		"react-scripts": "^5.0.0",
+		"webpack": "5",
+		"typescript": "^4.5.4",
+		"webpack-cli": "^4.9.2",
+		"copy-webpack-plugin": "^10.2.4"
+```
+
+​	The step above is required to prevent webpack installing incompatible dependencies into Volto. 
+
+- Run the solution using `yarn start:dev`
+
 # Releasing a new version to npm
 
 Build and release a formal version of chart-builder:
