@@ -31,7 +31,7 @@ are using an npm packaged version.
 
 ## Testing in Volto
 
-To test / review a branch within dd-cms
+To test / review a branch of chart builder within dd-cms
 
 - Replace the `tag` key in `mrs.developer.json` with a `branch` key and set the value with the branch name to test. e.g:
 
