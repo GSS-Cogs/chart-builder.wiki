@@ -44,7 +44,7 @@ To test / review a branch of chart builder within dd-cms
 
 - Run the command `yarn develop` in `/dd-cms/volto`. This will invoke mrs developer to sync the specified branch of chart builder into the `volto/add-ons/chart-builder` directory
 
-- Delete the following dependencies from `volto/add-ons/chart-builder/package.json`
+- Delete the following dependencies from `volto/src/addons/chart-builder/package.json`
 
 ```
 		"react-scripts": "^5.0.0",
