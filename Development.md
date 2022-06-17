@@ -49,7 +49,6 @@ To test / review a branch of chart builder within dd-cms
 ```
 		"react-scripts": "^5.0.0",
 		"webpack": "5",
-		"typescript": "^4.5.4",
 		"webpack-cli": "^4.9.2",
 		"copy-webpack-plugin": "^10.2.4"
 ```
