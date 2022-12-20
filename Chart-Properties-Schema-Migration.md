@@ -8,4 +8,12 @@ As Chart Builder evolves to meet the requirements of new business domains, datas
 
 * In the Volto chart builder add-on the properties for each chart are stored in the Volto block state as JSON.
 
-A benefit of using this schema based approach to maintaining the chart properties is that the schema can be used to update the properties of chart instances created using an earlier version of the schema. The volto add-on version of chart builder contains migration logic to do just this. An explanation the migration logic is provided in `chartPropertiesMigrator.js`. In very simple psuedocode the migration logic maps through the ChartPropertiesSchema and updates the stored properties and property sections of that chart to match the schema.  
+**Properties Migration**
+
+A benefit of using this schema based approach to maintaining the chart properties is that the schema can be used to update the properties of chart instances created using an earlier version of the schema. The volto add-on version of chart builder contains migration logic to do just this.  
+
+An explanation the migration logic is provided in `chartPropertiesMigrator.js` of `volto-chart-builder` but in very simple terms the migration logic maps through the ChartPropertiesSchema and updates the stored properties and property sections of that chart to match the schema. 
+
+  
+
+
