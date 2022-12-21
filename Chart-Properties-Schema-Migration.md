@@ -8,12 +8,19 @@ As Chart Builder evolves to meet the requirements of new business domains, datas
 
 * In the Volto chart builder add-on the properties for each chart are stored in the Volto block state as JSON.
 
-**Properties Migration**
+**Properties migration**
 
 A benefit of using this schema based approach to maintaining the chart properties is that the schema can be used to update the properties of chart instances created using an earlier version of the schema. The volto add-on version of chart builder contains migration logic to do just this.  
 
 An explanation the migration logic is provided in `chartPropertiesMigrator.js` of `volto-chart-builder` but in very simple terms the migration logic maps through the ChartPropertiesSchema and updates the stored properties and property sections of that chart to match the schema. 
 
-  
+**Behaviour of the migration logic**
+
+* The migration logic is activated only when an individual chart enters edit mode (there is no site-wide migration action)
+* The migrated schema will only be saved if the author clicks saves the chart (i.e. closing out of edit mode will not save the change)
+* Any property sections and/or individual properties removed by the latest schema will not show in the chart properties side panel
+* Any new property sections and/or individual properties added by the latest schema will show in the chart properties side panel and will take default values
+* Any property sections and/or individual properties that remain unchanged (between schema and current state) will retain their current property values (this is the most common case as most properties wont change between schema updates)
+* The migration logic doesn't migrate property values in the rare case where they might move from one section to another. In this rare case then the release notes would need to advise users to update the default value of the 'new' property in the new section.
 
 
