@@ -1,4 +1,4 @@
-As Chart Builder evolves to meet the requirements of new business domains, datasets and visualisations the number of chart properties available to content creators increases. 
+As Chart Builder evolves to meet the requirements of new business domains, datasets and visualisations the number of chart properties available to content creators increases. To keep existing chart content up to date their stored properties (and property sections) need to be migrated to match the latest properties schema.
 
 **Chart properties fundamentals:**
 
