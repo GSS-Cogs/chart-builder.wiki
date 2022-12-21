@@ -21,6 +21,6 @@ An explanation the migration logic is provided in `chartPropertiesMigrator.js` o
 * Any new property sections and/or individual properties added by the latest schema will show in the chart properties side panel and will take default values
 * Any property sections and/or individual properties removed by the latest schema will not show in the chart properties side panel and will be removed from the stored properties of the chart
 * Any property sections and/or individual properties that remain unchanged (between schema and current state) will retain their current property values (this is the most common case as most properties wont change between schema updates)
-* The migration logic doesn't migrate property values in the rare case where they may move from one section to another. In this case the release notes would need to inform users to update the default value of the 'new' property
+* In the rare case where a property is moved from one section to another during the migration the stored value be not be preserved. In this case the release notes would need to inform content authors to update the default value of the 'new' property
 
 
