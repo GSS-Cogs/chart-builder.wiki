@@ -361,3 +361,9 @@ nivo - example of a high quality chart components library
 
 #### https://digital-agenda-data.eu/
 Examples of EU data visualisations based on open data
+
+#### [DataConnect22: Making Charts Accessible](https://www.youtube.com/watch?v=Ik1Qs6np8_U)
+https://www.youtube.com/watch?v=Ik1Qs6np8_U
+
+#### ONS Chart guide (draft) late 2022
+https://ons-design.notion.site/ONS-chart-style-guide-abc7605a97624dc2bc7f2a3e16379d82
